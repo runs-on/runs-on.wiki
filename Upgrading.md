@@ -12,7 +12,9 @@ Note: if you want to get alerted of new releases, please star and watch the repo
 
 <img width="956" alt="image" src="https://github.com/runs-on/runs-on/assets/6114/622a82a6-1951-4ca7-be9e-5655a4bbc137">
 
-4. On the next screen, ensure all required parameters are given, and modify the `App Version` parameter to match the new version (e.g. `v1.4.0`), then click `Next` until you get to the recap screen. At this point, click `Submit` after checking the permission boxes.
+4. On the next screen, ensure all required parameters are given, and modify the `App Version` parameter to match the new version (e.g. `v1.3.10`), then click `Next` until you get to the recap screen. At this point, click `Submit` after checking the permission boxes.
+
+![image](https://github.com/runs-on/runs-on/assets/6114/996e3d1e-c627-4e25-92f8-a1b5c86f5124)
 
 <img width="1026" alt="image" src="https://github.com/runs-on/runs-on/assets/6114/15c96ffa-1c4f-453c-9706-7121cabd71eb">
 
