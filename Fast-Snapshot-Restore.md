@@ -1,15 +1,20 @@
-> ![NOTE]
-> This feature costs $0.75/hour, i.e. ~$540/month, so please only enable if the speedup is enough to justify the cost.
-> 
-> RunsOn will probably ship with an automated way to enable this, but for now you must do it manually.
+## Important
+
+This feature costs $0.75/hour, i.e. ~$540/month, so please only enable if the speedup is enough to justify the cost.
+
+RunsOn will probably ship with an automated way to enable this, but for now you must do it manually.
+
+## Context
 
 EBS volumes are created from a snapshot. When the instance boots, only the required blocks are pulled from the underlying storage (S3) on-demand. Which means the first few minutes of running stuff on EC2 instances is slower, due to the need to pull all the blocks from the snapshot, whenever a specific section of the disk is accessed.
 
 This is especially true with larger AMIs, since the number of non-zero blocks will be higher. This is why the ubuntu-full image provided by RunsOn is slower to boot and operate than the base images.
 
-To alleviate this issue, AWS provides a way to get prewarmed volumes using a feature called [EBS Fast Snapshot Restore](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-fast-snapshot-restore.html). Enabling FSR will make the runners that boot ubuntu22 full images be up and ready for workflow consumption in ~40s instead of ~100s.
+To alleviate this issue, AWS provides a way to get prewarmed volumes using a feature called [EBS Fast Snapshot Restore](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-fast-snapshot-restore.html) (FSR). Enabling FSR will make the runners that boot ubuntu22 full images be up and ready for workflow consumption in ~40s instead of ~100s.
 
 The way this works is that you must enable FSR for the image snapshot, in the AZs where you will use it. In the case of RunsOn, all your runners launch from a single AZ (specified in the CloudFormation template), so you only need to enable FSR in a single AZ.
+
+## Steps to enable FSR
 
 Below are the steps to enable FSR on one of the full ubuntu22 images provided by RunsOn:
 
