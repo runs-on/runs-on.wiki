@@ -21,7 +21,9 @@ You will then be directed to a screen where you can adjust your app name, and th
 
 <img width="580" alt="Permissions" src="https://github.com/runs-on/runs-on/assets/6114/235795d5-a514-46ed-8bb0-d0bf1b315d7d">
 
-Finally, refresh your RunsOn entrypoint page until you see the following success screen:
+Important: your RunsOn app will need to restart to take into account the new GitHub App credentials, which means the RunsOn entrypoint page will display a blank page for a few seconds while it reboots. This only happens on the first installation.
+
+So at this point, refresh your RunsOn entrypoint page until you see the following success screen:
 
 <img width="580" alt="Success" src="https://github.com/runs-on/runs-on/assets/6114/40ffe3ba-2b61-4325-ae03-0db5e539098c">
 
