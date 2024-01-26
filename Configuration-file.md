@@ -59,6 +59,14 @@ images:
     ami: ami-abcdef1234
 ```
 
+You can then reference them in your workflows:
+
+```yaml
+runs-on: runs-on,image=mycustomimage
+# or
+runs-on: runs-on,image=otherimage
+```
+
 As you can see, you can either reference a specific image `ami` identifier, or one based on a `name` (including wildcards). If a wildcard name is used, the most recent image matching the name will be selected. Make sure the image is present in the region where you have installed RunsOn.
 
 Architecture must be specified, and can be one of `x64` or `arm64`.
