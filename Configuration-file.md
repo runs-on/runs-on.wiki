@@ -75,7 +75,11 @@ You can also define a `preinstall` script, that will be executed before the runn
 
 ## Admins
 
-RunsOn provides SSH access to the runners (unless you added the `ssh=false` label). By default, the first 10 collaborators on the repository with push permission will have their public SSH keys added to the runner. For repositories with a higher number of collaborators, or to avoid having too many SSH keys populated on the runner, you might want to specify the list of admins yourself.
+RunsOn provides SSH access to the runners (unless you added the `ssh=false` label).
+
+By default, the first 10 collaborators on the repository with push permission will have their public SSH keys added to the runner.
+
+For repositories with a higher number of collaborators, or to avoid having too many SSH keys populated on the runner, you might want to specify the list of admins yourself.
 
 ```yaml
 # .github/runs-on.yml
