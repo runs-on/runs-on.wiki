@@ -1,4 +1,4 @@
-RunsOn can read configuration from a specific file in the repository where the workflow resides. This file lives in the `.github` repository, at the following place: `.github/runs-on.yml`.
+RunsOn _can_ read configuration from a specific file in the repository where the workflow resides. This file lives in the `.github` repository, at the following place: `.github/runs-on.yml`.
 
 It is YAML formatted, and can have the following top-level attributes:
 
@@ -6,7 +6,7 @@ It is YAML formatted, and can have the following top-level attributes:
 - `images`
 - `admins`
 
-**Important:** RunsOn only reads configuration from the repository default branch. If you update the configuration file in a branch, the new settings will not be applied until the branch is merged into the default branch.
+**Important:** RunsOn only reads this configuration file from the repository default branch. If you update the configuration file in a branch, the new settings will not be applied until the branch is merged into the default branch.
 
 ## Runners
 
