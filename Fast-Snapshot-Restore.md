@@ -2,7 +2,7 @@
 
 This feature costs $0.75/hour, i.e. ~$540/month, so please only enable if the speedup is enough to justify the cost. It is only useful for the FULL ubuntu22 images, since the base images are small enough to quickly boot (especially ARM64 variant is very fast).
 
-RunsOn will probably ship with an automated way to enable this, but for now you must do it manually.
+Since v1.5.0, full images have been greatly improved, and as such this feature should not longer be useful (gain is only 20-30s of boot time).
 
 ## Context
 
