@@ -1,8 +1,8 @@
-## Administration
+### Administration
 
 * [[Installing]]
 * [[Upgrading]]
 
-## Usage
+### Usage
 
 * [[Configuration file]]
