@@ -2,6 +2,7 @@
 
 * [[Installing]]
 * [[Upgrading]]
+* [[Fast Snapshot Restore]]
 
 ### Usage
 
