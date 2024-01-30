@@ -1,6 +1,6 @@
 Whenever a new version of RunsOn is available, you will need to update your current stack with the latest version of the CloudFormation template.
 
-Note: if you want to get alerted of new releases, please star and watch the repository, and/or subscribe to the [mailing list](http://runs-on.lemonsqueezy.com).
+Note: if you want to get alerted of new releases, please star and watch the repository, and/or subscribe to the [mailing list](https://buy.runs-on.com).
 
 1. Go to `CloudFormation > Stacks`, then click on your RunsOn stack.
 
