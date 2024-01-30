@@ -14,8 +14,6 @@ Note: if you want to get alerted of new releases, please star and watch the repo
 
 4. On the next screen, ensure all required parameters are given, then click `Next` until you get to the recap screen. At this point, click `Submit` after checking the permission boxes.
 
-<img width="447" alt="image" src="https://github.com/runs-on/runs-on/assets/6114/3d5ffa56-82df-4d01-87cd-c535a28a10ed">
-
 <img width="1026" alt="image" src="https://github.com/runs-on/runs-on/assets/6114/15c96ffa-1c4f-453c-9706-7121cabd71eb">
 
 You should then receive an email when your installation is up to date.
