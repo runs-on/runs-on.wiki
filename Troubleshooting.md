@@ -1,3 +1,20 @@
+Runners can fail to start for a variety of reasons. RunsOn will alert you by email (assuming you have confirmed the SNS Topic notification when you setup the stack).
+
+
+## View the application logs
+
+It can be useful to access the logs of RunsOn to see more details about the issues. This can either be done from CloudWatch UI, or with `awslogs` command:
+
+```
+pip install awslogs
+```
+
+Now replace the log group with yours, and you can do:
+
+```
+AWS_PROFILE=your-aws-profile awslogs get --aws-region eu-west-1 /aws/apprunner/RunsOnService-6Gwxsz1vjfMD/356d75069c2c4ec89b0e452c51778ce8/application -wGS -s 30m --timestamp
+```
+
 ## Failed to create instance
 
 This can happen due to multiple reasons:
