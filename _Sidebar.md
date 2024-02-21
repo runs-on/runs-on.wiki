@@ -7,3 +7,4 @@
 ### Usage
 
 * [[Configuration file]]
+* [[Troubleshooting]]
