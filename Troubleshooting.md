@@ -1,1 +1,1 @@
-See guide in <https://runs-on.com/guides/troubleshoot/>.
+See guide in <https://runs-on.com/guides/troubleshoot>.
