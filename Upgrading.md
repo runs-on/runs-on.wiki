@@ -1,1 +1,1 @@
-This documentation has moved [here](https://runs-on/guides/upgrade).
+This documentation has moved [here](https://runs-on.com/guides/upgrade).
