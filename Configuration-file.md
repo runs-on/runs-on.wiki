@@ -1,1 +1,1 @@
-This documentation has moved [here](https://runs-on/reference/configuration).
+This documentation has moved [here](https://runs-on.com/reference/configuration).
